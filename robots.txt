@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://portifolio-dev-nu-ten.vercel.app/sitemap.xml
