@@ -7,8 +7,8 @@
       skip: "Pular para o conteúdo", navAria: "Navegação principal", navToggleOpen: "Abrir menu", navToggleClose: "Fechar menu", brandAria: "Luis Miguel — início", factsAria: "Resumo profissional", photoAlt: "Foto de Luis Miguel Gomes Oliveira, desenvolvedor Full Stack", whatsappAria: "WhatsApp: +55 14 99836-4178",
       navAbout: "Início", navProjects: "Sistemas", navServices: "Como posso ajudar", navSkills: "Competências", navExperience: "Experiência", navEducation: "Formação", navContact: "Contato", headerCta: "Falar comigo", floatingContact: "Falar comigo",
       heroEyebrow: "DESENVOLVIMENTO DE SOFTWARE · PIRAJU, SP", heroTitle: "Sistemas web que fazem o seu negócio andar.", heroSummary: "Desenvolvedor Full Stack · Piraju-SP.", heroLine1: "Aplicações web com TypeScript, Vue/Nuxt, React, Node.js e Cloudflare Workers/D1.", heroLine2: "Automação com Python.", heroLine3: "Estudo SAP ABAP/RAP e agentes de IA.", photoFullStack: "Full Stack", viewSystems: "Ver sistemas", talkToMe: "Falar comigo", downloadResumePt: "Currículo (PT)", downloadResumeEn: "Currículo (EN)",
-      factExperience: "4 anos de experiência Full Stack · desde 2022", factSystems: "6 sistemas em destaque", factEducation: "Engenharia de Software na Unifio", factSap: "Formação SAP: Joule Studio e ABAP Cloud",
-      systemsEyebrow: "SOLUÇÕES QUE TIRAM IDEIAS DO PAPEL", systemsTitle: "Sistemas", systemsIntro: "Cada sistema parte de uma necessidade prática e transforma etapas manuais em fluxos mais claros.", filterAria: "Filtrar sistemas por tecnologia", filterAll: "Todas", filterEmpty: "Nenhum sistema encontrado com essa tecnologia.", problemLabel: "Problema", solutionLabel: "O que o sistema faz", technologiesLabel: "Tecnologias", openProject: "Ver projeto",
+      factExperience: "4 anos de experiência Full Stack · desde 2022", factSystems: "7 sistemas em destaque", factEducation: "Engenharia de Software na Unifio", factSap: "Formação SAP: Joule Studio e ABAP Cloud",
+      systemsEyebrow: "SOLUÇÕES QUE TIRAM IDEIAS DO PAPEL", systemsTitle: "Sistemas", systemsIntro: "Cada sistema parte de uma necessidade prática e transforma etapas manuais em fluxos mais claros.", filterAria: "Filtrar sistemas por tecnologia", filterAll: "Todas", filterEmpty: "Nenhum sistema encontrado com essa tecnologia.", problemLabel: "Problema", solutionLabel: "O que o sistema faz", technologiesLabel: "Tecnologias", openProject: "Ver código", galleryLabel: "Galeria",
       helpEyebrow: "TECNOLOGIA A SERVIÇO DO SEU DIA A DIA", helpTitle: "Como posso ajudar", helpIntro: "Soluções pensadas para simplificar operações, conectar ferramentas e apoiar decisões.",
       services: [
         { icon: "↗", title: "Sistemas web sob medida", description: "Aplicações alinhadas aos processos e às necessidades do seu negócio." },
@@ -30,14 +30,14 @@
       testimonialsEyebrow: "DEPOIMENTOS", testimonialsTitle: "O que dizem sobre o trabalho",
       contactEyebrow: "VAMOS CONVERSAR?", contactTitle: "Conte o que você precisa colocar em movimento.", contactText: "Seja uma ideia nova ou uma melhoria, podemos conversar sobre o próximo passo.", sendEmail: "Enviar e-mail",
       footerText: "Tecnologia com propósito, feita para pessoas.", backTop: "Voltar ao início ↑", pageDescription: "Luis Miguel Gomes Oliveira — Desenvolvedor Full Stack desde 2022. Sistemas web, automação e tecnologia para negócios.",
-      statusTranslations: { "Sistema interno": "Sistema interno", "Projeto interno": "Projeto interno", "Projeto": "Projeto" }
+      statusTranslations: { "Sistema interno": "Sistema interno", "Projeto interno": "Projeto interno", "Projeto": "Projeto", "Em fase final": "Em fase final" }
     },
     en: {
       skip: "Skip to content", navAria: "Main navigation", navToggleOpen: "Open menu", navToggleClose: "Close menu", brandAria: "Luis Miguel — home", factsAria: "Professional summary", photoAlt: "Photo of Luis Miguel Gomes Oliveira, Full Stack Developer", whatsappAria: "WhatsApp: +55 14 99836-4178",
       navAbout: "Home", navProjects: "Systems", navServices: "How I can help", navSkills: "Skills", navExperience: "Experience", navEducation: "Education", navContact: "Contact", headerCta: "Contact me", floatingContact: "Contact me",
       heroEyebrow: "SOFTWARE DEVELOPMENT · PIRAJU, BRAZIL", heroTitle: "Web systems that keep your business moving.", heroSummary: "Full Stack Developer · Piraju, Brazil.", heroLine1: "Web apps with TypeScript, Vue/Nuxt, React, Node.js, and Cloudflare Workers/D1.", heroLine2: "Automation with Python.", heroLine3: "Studying SAP ABAP/RAP and AI agents.", photoFullStack: "Full Stack", viewSystems: "See systems", talkToMe: "Contact me", downloadResumePt: "Resume (PT)", downloadResumeEn: "Resume (EN)",
-      factExperience: "4 years of Full Stack experience · since 2022", factSystems: "6 featured systems", factEducation: "Software Engineering at Unifio", factSap: "SAP training: Joule Studio and ABAP Cloud",
-      systemsEyebrow: "SOLUTIONS THAT TURN IDEAS INTO REALITY", systemsTitle: "Systems", systemsIntro: "Each system starts with a practical need and turns manual steps into clearer workflows.", filterAria: "Filter systems by technology", filterAll: "All", filterEmpty: "No systems found for this technology.", problemLabel: "Problem", solutionLabel: "What the system does", technologiesLabel: "Technologies", openProject: "View project",
+      factExperience: "4 years of Full Stack experience · since 2022", factSystems: "7 featured systems", factEducation: "Software Engineering at Unifio", factSap: "SAP training: Joule Studio and ABAP Cloud",
+      systemsEyebrow: "SOLUTIONS THAT TURN IDEAS INTO REALITY", systemsTitle: "Systems", systemsIntro: "Each system starts with a practical need and turns manual steps into clearer workflows.", filterAria: "Filter systems by technology", filterAll: "All", filterEmpty: "No systems found for this technology.", problemLabel: "Problem", solutionLabel: "What the system does", technologiesLabel: "Technologies", openProject: "View code", galleryLabel: "Gallery",
       helpEyebrow: "TECHNOLOGY FOR YOUR DAY-TO-DAY", helpTitle: "How I can help", helpIntro: "Solutions designed to simplify operations, connect tools, and support decisions.",
       services: [
         { icon: "↗", title: "Custom web systems", description: "Applications aligned with your business processes and needs." },
@@ -59,7 +59,7 @@
       testimonialsEyebrow: "TESTIMONIALS", testimonialsTitle: "What people say about the work",
       contactEyebrow: "LET'S TALK", contactTitle: "Tell me what you need to get moving.", contactText: "Whether it is a new idea or an improvement, we can talk about the next step.", sendEmail: "Send an email",
       footerText: "Purposeful technology, made for people.", backTop: "Back to top ↑", pageDescription: "Luis Miguel Gomes Oliveira — Full Stack Developer since 2022. Web systems, automation, and technology for businesses.",
-      statusTranslations: { "Sistema interno": "Internal system", "Projeto interno": "Internal project", "Projeto": "Project" }
+      statusTranslations: { "Sistema interno": "Internal system", "Projeto interno": "Internal project", "Projeto": "Project", "Em fase final": "Final development stage" }
     }
   };
   const icons = {
@@ -99,9 +99,35 @@
     const projects = data.projects.filter(function (project) { return !activeFilter || project.tags.includes(activeFilter); });
     document.getElementById("projectsGrid").innerHTML = projects.map(function (project) {
       const link = project.link ? '<a class="project-link" href="' + project.link + '" target="_blank" rel="noreferrer">' + labels.openProject + ' <span aria-hidden="true">↗</span></a>' : "";
-      return '<article class="project-card reveal-target"><div class="project-topline"><span class="project-status">' + (labels.statusTranslations[text(project.status)] || text(project.status)) + '</span></div><h3>' + text(project.title) + '</h3><div class="project-details"><p class="project-detail"><strong>' + labels.problemLabel + '</strong><span>' + text(project.challenge) + '</span></p><p class="project-detail"><strong>' + labels.solutionLabel + '</strong><span>' + text(project.description) + '</span></p><p class="project-detail"><strong>' + labels.technologiesLabel + '</strong><span>' + project.tags.join(", ") + '</span></p></div><div class="project-tags">' + project.tags.map(function (tag) { return '<span class="project-tag">' + tag + '</span>'; }).join("") + "</div>" + link + "</article>";
+      const gallery = project.galleryFolder ? '<div class="project-gallery" data-gallery-folder="' + project.galleryFolder + '" data-gallery-label="' + labels.galleryLabel + '"></div>' : "";
+      return '<article class="project-card reveal-target"><div class="project-topline"><span class="project-status">' + (labels.statusTranslations[text(project.status)] || text(project.status)) + '</span></div><h3>' + text(project.title) + '</h3><div class="project-details"><p class="project-detail"><strong>' + labels.problemLabel + '</strong><span>' + text(project.challenge) + '</span></p><p class="project-detail"><strong>' + labels.solutionLabel + '</strong><span>' + text(project.description) + '</span></p><p class="project-detail"><strong>' + labels.technologiesLabel + '</strong><span>' + project.tags.join(", ") + '</span></p></div><div class="project-tags">' + project.tags.map(function (tag) { return '<span class="project-tag">' + tag + '</span>'; }).join("") + "</div>" + link + gallery + "</article>";
     }).join("");
     document.getElementById("filterEmpty").hidden = projects.length > 0;
+    renderProjectGalleries();
+  }
+
+  function renderProjectGalleries() {
+    document.querySelectorAll(".project-gallery").forEach(function (gallery) {
+      const folder = gallery.dataset.galleryFolder;
+      fetch(folder + "/manifest.json")
+        .then(function (response) { return response.ok ? response.json() : []; })
+        .then(function (images) {
+          if (!Array.isArray(images) || images.length === 0) {
+            gallery.remove();
+            return;
+          }
+          gallery.innerHTML = '<p class="project-gallery-title">' + gallery.dataset.galleryLabel + '</p><div class="project-gallery-grid">' +
+            images.map(function (image) {
+              const src = folder + "/" + encodeURIComponent(image.file);
+              const alt = typeof image.alt === "object" ? text(image.alt) : (typeof image.alt === "string" ? image.alt : (language === "pt" ? "Imagem do projeto PetLembra" : "PetLembra project image"));
+              return '<figure class="project-gallery-item"><img src="' + src + '" alt="' + alt.replace(/"/g, "&quot;") + '" loading="lazy"></figure>';
+            }).join("") +
+            "</div>";
+        })
+        .catch(function () {
+          gallery.remove();
+        });
+    });
   }
 
   function renderFilters() {

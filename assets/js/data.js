@@ -29,6 +29,21 @@ window.PORTFOLIO_DATA = {
   ],
   projects: [
     {
+      title: "PetLembra",
+      status: { pt: "Em fase final", en: "Final development stage" },
+      challenge: {
+        pt: "Recompra e vacinações eram controladas manualmente ou pela memória.",
+        en: "Repeat purchases and vaccinations were managed manually or from memory."
+      },
+      description: {
+        pt: "Sistema por assinatura para pet shops e agropecuárias. Organiza uma fila do dia, calendário e mensagens de WhatsApp para avisar cada cliente quando chamar de volta.",
+        en: "Subscription system for pet shops and agricultural stores. It organizes a daily queue, calendar, and WhatsApp messages to remind each customer when to come back."
+      },
+      tags: ["Nuxt", "Vue", "TypeScript", "Tailwind", "Hono", "Cloudflare Workers", "D1", "R2"],
+      link: "https://github.com/LuisMiguel-Enginner/PetLembra",
+      galleryFolder: "./assets/img/linkedin"
+    },
+    {
       title: "Test",
       status: { pt: "Sistema interno", en: "Internal system" },
       challenge: {
